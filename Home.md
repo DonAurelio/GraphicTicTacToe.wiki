@@ -20,7 +20,6 @@ you can check these concepts in the recommend Youtube Tutorial.
 This is basically what we are going to do
 
 <img src="https://github.com/DonAurelio/GraphicTicTacToe/blob/master/wiki/Home/1.png">
-
   
 # References
 
